@@ -54,8 +54,8 @@
 
 
 
-#### Name: NANDHAKUMAR G
-#### Register Number: 212225040272
+#### Name: SRI HARI KRISHNA D T 
+#### Register Number: 212224240160
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
